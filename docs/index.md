@@ -2,7 +2,9 @@
 
 Continuous Intelligence | Project 03 | Example Report
 
-## Overview
+## Example Project
+
+### Overview
 
 This project explores how raw operational measurements
 can be transformed into useful monitoring signals.
@@ -11,7 +13,7 @@ Individual measurements provide information,
 but derived signals can make system behavior
 easier to interpret and compare.
 
-## Data
+### Data
 
 The example contains 10 observations of system activity.
 
@@ -23,23 +25,23 @@ Each observation includes:
 
 [View Example Dataset](https://github.com/denisecase/cintel-03-signal-design/blob/main/data/system_metrics.csv)
 
-## Methods
+### Methods
 
 The pipeline creates three monitoring signals.
 
-### Error Rate
+#### Error Rate
 
 Error rate measures the proportion of failed requests.
 
     error_rate = errors / requests
 
-### Average Latency
+#### Average Latency
 
 Average latency estimates response time per request.
 
     avg_latency_ms = total_latency_ms / requests
 
-### Throughput
+#### Throughput
 
 The example uses the number of requests per observation
 as its throughput indicator.
@@ -49,7 +51,7 @@ as its throughput indicator.
 The pipeline handles zero-request observations
 without dividing by zero.
 
-## Results
+### Results
 
 The example signals reveal:
 
@@ -63,6 +65,32 @@ The output contains the original measurements
 alongside the derived monitoring signals.
 
 [View Signal Results](https://github.com/denisecase/cintel-03-signal-design/blob/main/artifacts/signals.csv)
+
+### Interpretation
+
+Error rate provides a useful indicator of reliability,
+while average latency describes responsiveness.
+
+Request counts provide additional context about activity.
+
+Together, these signals offer a more informative view
+of system behavior than the raw measurements alone.
+
+### Limitations
+
+The example does not establish acceptable performance
+thresholds or evaluate changes over time.
+
+Request counts are not normalized by elapsed time,
+so they represent throughput only when observation
+intervals are comparable.
+
+### Conclusion
+
+Effective monitoring begins with thoughtful signal design.
+
+Signals should reflect the operational questions
+that the monitoring system is intended to answer.
 
 ## Perform Initial Technical Modification
 
@@ -89,31 +117,38 @@ Replace this with a description of what you observed after making the change.
 Did it match your prediction?
 Briefly explain.
 
-## Interpretation
+## Custom Project
 
-Error rate provides a useful indicator of reliability,
-while average latency describes responsiveness.
+Complete the sections that fit this project.
+Leave the others for later.
 
-Request counts provide additional context about activity.
+### System and Question
 
-Together, these signals offer a more informative view
-of system behavior than the raw measurements alone.
+Replace this with the system you are monitoring and your question.
 
-## Limitations
+### Data
 
-The example does not establish acceptable performance
-thresholds or evaluate changes over time.
+Replace this with a description of your observations.
 
-Request counts are not normalized by elapsed time,
-so they represent throughput only when observation
-intervals are comparable.
+### Signals
 
-## Conclusion
+Replace this with the signals you calculated and why they are useful.
 
-Effective monitoring begins with thoughtful signal design.
+### Detection Rules
 
-Signals should reflect the operational questions
-that the monitoring system is intended to answer.
+Replace this with your thresholds and why they are reasonable.
+
+### Change Over Time
+
+Replace this with your rolling windows or baseline comparison.
+
+### Assessment
+
+Replace this with what the evidence says about the system.
+
+### Limitations
+
+Replace this with what your approach could miss.
 
 ## Documentation Index
 
