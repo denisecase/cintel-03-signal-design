@@ -45,7 +45,7 @@ Build documentation:
 uv run zensical build
 ```
 
-## pre-commit
+## prek
 
-- pre-commit runs only on tracked / staged files.
+- prek runs only on tracked / staged files.
 - Developers should `git add -A` files before expecting hooks to run.
