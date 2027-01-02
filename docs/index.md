@@ -169,5 +169,5 @@ Replace this with what your approach could miss.
 
 - [Project Instructions](project-instructions.md)
 - [EPIC Workflows](https://professional-analytics.github.io/epic/)
-- [Professional Python Project Explainer](https://pup-pack.github.io/professional-python-project-explainer/).
-- [Suggested Datasets](https://denisecase.github.io/pro-analytics-02/reference/datasets/cintel/)
+- [Silent Helpers](https://github.com/pup-pack/templates/blob/main/docs/silent-helpers.md): why projects have so many files.
+- [Suggested Datasets](https://professional-analytics.github.io/epic/reference/datasets/cintel/)
